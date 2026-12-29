@@ -1,0 +1,26 @@
+{
+  "name": "star-flipper-87",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Star Flipper '87 — a tabletop pinball machine with two flippers, bumpers, targets and a star hole.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check:browser": "node scripts/browser-check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^6.0.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
